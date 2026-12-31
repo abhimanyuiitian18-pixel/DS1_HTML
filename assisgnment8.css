@@ -1,0 +1,29 @@
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    border: 3px solid black;
+}
+
+.profile {
+    background-color:#007bff;
+    justify-content: center;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+    color: white;
+    margin-top: 7px;
+}
+.card {
+    justify-content: center;
+    width: 200px;
+    text-align: center;
+    background-color: white;
+    margin: 45px;
+    justify-content: space-between;
+    margin-bottom: 7px;
+
+}

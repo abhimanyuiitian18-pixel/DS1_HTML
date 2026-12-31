@@ -1,0 +1,35 @@
+.outer {
+
+    border: 3px solid black;
+    height: 178px;
+}
+
+h3 {
+    text-align: center;
+    background-color: #9aa0a6;
+    padding: 0 18px;
+    margin: 0 3px;
+    margin-bottom: 10px;
+    height: 30px;
+}
+
+span {
+    color: red
+}
+
+nav.first a {
+    background-color: #add8e6;
+    text-decoration: none;
+    display: inline;
+    margin-right: 3px;
+    padding-bottom: 8px;
+}
+
+nav.second a {
+    background-color: lightgreen;
+    color: blue;
+    display: inline;
+    margin-right: 3px;
+    text-decoration: none;
+    padding: 7px;
+}

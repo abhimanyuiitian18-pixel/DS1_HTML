@@ -1,0 +1,32 @@
+.outer{
+    text-align: center;
+    border: 2px solid black;
+    padding: 10px;
+}
+.heading{
+    color: aliceblue;
+    text-align: center;
+    background-color: black;
+    padding: 8px;
+}
+
+.inner{
+    margin-left: 500px;
+    width: 400px;
+    border: 1px solid black;
+    align-items: center;
+    padding: 5px;
+    text-align: start;
+}
+.new-price{
+    font-size: large;
+    font-weight: bold;
+    color: green;
+}
+.old-price{
+    text-decoration: line-through;
+}
+button{
+    background-color: aqua;
+    width: 100%;
+}
